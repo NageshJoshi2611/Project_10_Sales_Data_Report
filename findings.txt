@@ -1,0 +1,39 @@
+PROJECT 10: SALES DATA REPORT WITH PANDAS
+==========================================
+
+Dataset overview
+- Original records: 75
+- Valid records used for analysis: 71
+- Records excluded: 4
+- Products: 5
+- Period covered: 01 Jan 2026 to 28 Mar 2026
+- Total units sold: 346
+- Total revenue: 358,968.52
+
+Data cleaning decisions
+- Converted date values using pandas to_datetime(errors='coerce').
+- Converted quantity and price using to_numeric(errors='coerce').
+- Invalid or missing date, quantity, and price values became missing values.
+- Removed rows that could not be used to calculate revenue, and excluded non-positive quantities and negative prices.
+- Kept the remaining valid records for summaries and charts.
+
+Three insights
+1. Headphones generated the highest product revenue
+   (124,712.08) in the cleaned dataset.
+2. 2026-03 was the strongest month, with revenue of
+   141,637.48.
+3. 2026-02 had the lowest monthly revenue
+   (103,475.60); monthly performance therefore varied
+   during the period.
+
+Recommendation
+Review stock availability and promotion plans for the highest-revenue product.
+Compare the lower-performing month with the strongest month to identify
+possible causes before changing prices or inventory.
+
+Files produced
+- summary.csv: product-wise revenue, units and transaction count
+- monthly_summary.csv: month-wise revenue and units
+- cleaned_sales.csv: cleaned transaction-level data with revenue
+- revenue_by_product.png: product revenue bar chart
+- revenue_by_month.png: monthly revenue line chart
